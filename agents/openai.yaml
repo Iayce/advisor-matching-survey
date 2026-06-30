@@ -1,0 +1,4 @@
+interface:
+  display_name: "Advisor Matching Survey"
+  short_description: "Source-grounded advisor matching reports"
+  default_prompt: "Use $advisor-matching-survey to research and rank advisors for a student with verified source links."

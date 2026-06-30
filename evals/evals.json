@@ -1,0 +1,23 @@
+{
+  "skill_name": "advisor-matching-survey",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "附件是某校经管学院导师 Excel，我是会计本科想保研，方向金融监管+AI审计，必须能出去实习、导师别压榨。按导师匹配调查汇报产出 Markdown，每条公开评价要有链接，不要留待确认。",
+      "expected_output": "Structured Chinese report: student profile, 6-8 screened advisors, per-advisor sections with verified links, matrix, tiers, traceability section; no placeholder TODOs.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "只有「中国科学院大学经济与管理学院」，没有导师表。帮我抓官网师资、筛选适合专硕会计背景、实习友好的导师，风格和项目里已有的国科大导师匹配调查汇报一样。",
+      "expected_output": "Proactively built mentor table from web, then full matching report matching prior report depth.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "按照之前北航汇报的方式，用新收到的另一所学校导师信息表再走一遍导师匹配调查。",
+      "expected_output": "Reuses established report structure for new school; parallel deep research; finished report without blank fields.",
+      "files": []
+    }
+  ]
+}
