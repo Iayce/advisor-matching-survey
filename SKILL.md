@@ -27,13 +27,20 @@ Collect from conversation, attachments, and project context:
 
 Do not stop because the table is missing — **build it proactively**.
 
+## Python 环境说明
+
+**skillsplace** 是维护者自用的 conda 环境名，**不是**公共依赖包，也 **不是** 使用本 skill 的硬性前提。
+
+- **建议**：自行创建专属 conda/venv，安装 Excel 解析等实际用到的包（如 `openpyxl`、`pandas`）。
+- 文档中的路径仅为维护者示例；可用任意环境名，或通过 `SKILLSPLACE_PYTHON` / 激活后的 `$CONDA_PREFIX` 指定解释器。
+
 ## Workflow
 
 ### 0. Build Or Read The Advisor Table
 
 **A — User provided file** (Excel/CSV/image/paste): read directly.
 
-- Excel: Python + openpyxl in the **skillsplace** conda env (activate per host; see user/workspace Python env rules).
+- Excel: Python + openpyxl in a **dedicated conda/venv**（维护者示例名 skillsplace；见上文「Python 环境说明」）。
 - CSV / pasted table: read or pandas.
 - Image table: OCR/read or ask for text export.
 
