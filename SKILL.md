@@ -5,7 +5,7 @@ description: Use when the user asks for advisor/mentor/professor matching, gradu
 
 # Advisor Matching Survey
 
-Produce a **source-grounded advisor matching report**, not a generic recommendation list. The bar from real runs (国科大 32→8, 北航 14→8): **research first, verify every link, delete unresolved placeholders, never invent evaluations or URLs**.
+Produce a **source-grounded advisor matching report**, not a generic recommendation list. Quality bar from pilot runs (full faculty list → 6–8 shortlist, multi-hundred-line reports): **research first, verify every link, delete unresolved placeholders, never invent evaluations or URLs**.
 
 ## When To Use / When Not To
 
@@ -33,10 +33,7 @@ Do not stop because the table is missing — **build it proactively**.
 
 **A — User provided file** (Excel/CSV/image/paste): read directly.
 
-- Excel: Python + openpyxl in **skillsplace** conda env:
-  - macOS: `/Users/jaycexu/anaconda3/envs/skillsplace/bin/python`
-  - Windows: `D:\Anaconda\envs\skillsplace\python.exe`
-  - Linux server: `xsjenv/miniconda3/envs/skillsplace`
+- Excel: Python + openpyxl in the **skillsplace** conda env (activate per host; see user/workspace Python env rules).
 - CSV / pasted table: read or pandas.
 - Image table: OCR/read or ask for text export.
 

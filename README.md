@@ -16,7 +16,7 @@ Discoverable intent: [SkillsMP search — advisor matching](https://skillsmp.com
 | Verify | Every URL opened/fetched; no `待确认` placeholders in final report |
 | Report | `[学校]导师匹配调查汇报.md` with matrix, tiers, contact strategy, 溯源 |
 
-Real runs that shaped this skill: **国科大经管 32→8** (~593 lines) and **北航经管 14→8** (~621 lines) for an accounting undergrad prioritizing **实习友好** and **不压榨**.
+Pilot runs that shaped this skill: full college faculty lists narrowed to **6–8** candidates, with multi-section reports emphasizing **实习友好** and **不压榨** alongside direction fit.
 
 ## Install
 
@@ -30,13 +30,13 @@ Or symlink a local checkout:
 ln -s /path/to/advisor-matching-survey ~/.cursor/skills/advisor-matching-survey
 ```
 
-**macOS skillsplace** (Excel reads): `/Users/jaycexu/anaconda3/envs/skillsplace`
+**Python env**: run spreadsheet helpers in the host's **skillsplace** conda env when Excel parsing is needed.
 
 ## Fusion sources (transparent)
 
 This skill merges:
 
-1. **Local Lightest skill + 3 conversation mirrors** (茹静怡/北航/国科大 workflow)
+1. **Private pilot workflow iterations** (mentor-table fetch, parallel deep research, no-placeholder reports)
 2. **SkillsMP marketplace** research — see full table in [`references/fusion-sources.md`](references/fusion-sources.md)
 
 Key borrowed patterns (not copied code):
@@ -55,8 +55,8 @@ Key borrowed patterns (not copied code):
 
 ## Trigger examples
 
-- 「这是北航经管导师表，帮我做导师匹配调查汇报，要能实习、导师别太 push」
-- 「只有国科大经管学院名字，帮我抓师资表再匹配，风格和上次国科大报告一样」
+- 「这是某校经管学院导师表，帮我做导师匹配调查汇报，要能实习、导师别太 push」
+- 「只有学校+学院名字，帮我抓师资表再匹配，风格和上次报告一样」
 - 「保研选导师，按方向+实习+组内氛围排序，每条评价要有链接」
 
 ## License

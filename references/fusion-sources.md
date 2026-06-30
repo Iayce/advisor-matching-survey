@@ -1,16 +1,17 @@
 # Fusion Sources
 
-This skill was distilled from **local execution history** and **SkillsMP marketplace research** (2026-06-30). Items marked *read* were fetched into context; *search-only* came from SkillsMP keyword search metadata when GitHub fetch timed out.
+This skill was distilled from **private pilot workflows** and **SkillsMP marketplace research** (2026-06-30). Items marked *read* were fetched into context; *search-only* came from SkillsMP keyword search metadata when GitHub fetch timed out.
 
 ## Primary (local, fully integrated)
 
 | Source | What was absorbed |
 |---|---|
-| `/Users/jaycexu/0oddjob/rjy/.lightest/skills/advisor-matching-survey/SKILL.md` | Original Chinese workflow: 第〇步抓表、并行子 Agent 模板、国科大/北航报告结构、推荐指数 rubric、Excel/conda 路径 |
-| Lightest conversations (`a04d91c5…`, `39e950b5…`, `2c177b52…`) | User intent: 「按照之前的方式再走一遍」；**禁止**报告内留 `待确认/空白/信息不足`；必须补真实评价链接；国科大→北航复用同一深度 |
-| `国科大导师匹配调查汇报.md` (593 lines) | Screening exclusions, section depth, 茹静怡画像（会计/金融监管/AI+审计、实习+不压榨） |
-| `北航导师匹配调查汇报.md` (621 lines) | Second-school repeatability, 会计系方向匹配 |
-| `skill-creator` (workspace) | Frontmatter, progressive disclosure, bundled references, evals layout |
+| Private pilot skill draft | Chinese workflow: proactive mentor-table fetch, parallel sub-agent template, report skeleton, rating rubric, Excel/conda conventions |
+| Private agent conversations | User intent: repeat prior report format for a new school; **forbid** `待确认/空白/信息不足` in final output; fill real evaluation links |
+| Private matching reports (2 schools) | Screening exclusions, section depth, accounting/finance + internship + low-pressure constraints |
+| `skill-creator` (Anthropic-style) | Frontmatter, progressive disclosure, bundled references, evals layout |
+
+No student names, school names, mentor names, or local filesystem paths from those pilots are included in this public skill.
 
 ## SkillsMP marketplace (*search* / *read*)
 
